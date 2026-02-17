@@ -18,7 +18,7 @@ export default function About() {
       <h2>WORK EXPERIENCE :</h2>
       <div className="bubble">
         <ol>
-          <li>Internship – InternPe (Python Programming), Remote (Jul 2025 – Present) - <a href="internpe.png">certificate</a></li>
+          <li>Internship – InternPe (Python Programming), Remote (Jul 2025 – Present) - <a href="/internpe.png">certificate</a></li>
           <li>Member – ISTE, Knowledge Institute of Technology, Salem, Tamil Nadu (Sep 2024 – Present)</li>
           <li>PCB Board Making & IoT Device Development – KIOT Idea Lab</li>
         </ol>
